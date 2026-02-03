@@ -1,16 +1,40 @@
-## Hi there 👋
+# 👋 Hi, I'm Madhan!
 
-<!--
-**developer-madhan/developer-madhan** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Welcome to my GitHub profile! I'm a passionate software developer exploring code, building projects, and sharing ideas with the open-source community.
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 💼 About Me
+
+- 🔭 I’m currently working on interesting projects
+- 🌱 I’m learning new technologies
+- 👯 I’m open to collaboration on cool developer tools
+- 💬 Ask me about tech, code, and anything I’m building
+- ⚡ Fun fact: I love creating useful and creative code demos
+
+---
+
+## 🛠️ Skills
+
+- **Languages:** JavaScript, PHP, Python
+- **Frameworks:** Laravel, Node.js
+- **Tools:** Git, Docker, VSCode
+
+---
+
+## 📫 Contact Me
+
+Connect with me via:
+- 💼 GitHub: https://github.com/developer-madhan
+- 📧 Email: (add your email here)
+- 🌐 Website: (add your link here)
+
+---
+
+## 📊 My Stats
+
+![Madhan’s GitHub stats](https://github-readme-stats.vercel.app/api?username=developer-madhan&show_icons=true&theme=default)
+
+---
+
+Thanks for visiting! 😊
