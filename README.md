@@ -1,9 +1,9 @@
 <h1 align="center">Hi, I'm Madhankumar 👋</h1>
-<h3 align="center">Full-stack web developer · Angular · WordPress / WooCommerce · PHP</h3>
+<h3 align="center">Full-stack web developer · 3+ years · Angular · MERN · WordPress / WooCommerce · PHP</h3>
 
 <p align="center">
-  I build and run the storefront, checkout and back-office plugins for a multi-store jewellery e-commerce business,
-  from Angular 21 pages to WooCommerce ERP integrations.
+  Full-stack developer from Salem, Tamil Nadu. I've built MERN apps on AWS, led a team of 8,
+  and now run the storefront, checkout and back-office plugins for a multi-store jewellery e-commerce business.
 </p>
 
 <p align="center">
@@ -36,6 +36,19 @@ I'm the developer behind a production jewellery e-commerce platform: an **Angula
 
 ---
 
+## 🧭 Experience
+
+| Role | Company | Period | Highlights |
+|---|---|---|---|
+| **Full-Stack Web Developer** | Jewellery e-commerce company | Mar 2026 – Present | Angular 21 storefront, WooCommerce ERP sync plugins, checkout offer logic, 17 campaign pages, 40+ SEO guides |
+| **Senior Web Developer (Lead)** | TM Digital Tech | Mar 2025 – Mar 2026 | Led a team of 8 (4 developers, 4 interns), delivered service websites and web apps, ran hosting and deployments on Bluehost, GoDaddy and Hostinger |
+| **Senior Web Developer** | Airavad Web Solutions | Jul 2024 – Feb 2025 | Built and deployed MERN apps on AWS (EC2, S3, Route 53, CloudWatch), REST APIs and database query tuning |
+| **Junior Web Developer** | Airavath Technologies | Feb 2023 – Jun 2024 | Responsive React and jQuery apps with 40% faster page loads and 40% fewer bad form submissions, helped migrate legacy PHP/MySQL apps to MERN |
+
+🎓 **BSc Mathematics**, Vysya College, Salem (2014 – 2017)
+
+---
+
 ## 🛠️ Tech stack
 
 **Frontend**
@@ -46,6 +59,8 @@ I'm the developer behind a production jewellery e-commerce platform: an **Angula
 ![RxJS](https://img.shields.io/badge/RxJS-B7178C?style=for-the-badge&logo=reactivex&logoColor=white)
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+![jQuery](https://img.shields.io/badge/jQuery-0769AD?style=for-the-badge&logo=jquery&logoColor=white)
 ![Bootstrap](https://img.shields.io/badge/Bootstrap-7952B3?style=for-the-badge&logo=bootstrap&logoColor=white)
 
 **Backend and CMS**
@@ -55,9 +70,21 @@ I'm the developer behind a production jewellery e-commerce platform: an **Angula
 ![WooCommerce](https://img.shields.io/badge/WooCommerce-96588A?style=for-the-badge&logo=woocommerce&logoColor=white)
 ![Laravel](https://img.shields.io/badge/Laravel-FF2D20?style=for-the-badge&logo=laravel&logoColor=white)
 ![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
+![Express](https://img.shields.io/badge/Express.js-000000?style=for-the-badge&logo=express&logoColor=white)
+![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
 ![REST APIs](https://img.shields.io/badge/REST_APIs-009688?style=for-the-badge&logo=fastapi&logoColor=white)
+
+**Cloud and hosting**
+
+![AWS](https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonwebservices&logoColor=white)
+![EC2](https://img.shields.io/badge/EC2-FF9900?style=for-the-badge&logo=amazonec2&logoColor=white)
+![S3](https://img.shields.io/badge/S3-569A31?style=for-the-badge&logo=amazons3&logoColor=white)
+![Route 53](https://img.shields.io/badge/Route_53-8C4FFF?style=for-the-badge&logo=amazonroute53&logoColor=white)
+![cPanel](https://img.shields.io/badge/cPanel-FF6C2C?style=for-the-badge&logo=cpanel&logoColor=white)
+![Hostinger](https://img.shields.io/badge/Hostinger-673DE6?style=for-the-badge&logo=hostinger&logoColor=white)
+![GoDaddy](https://img.shields.io/badge/GoDaddy-1BDBDB?style=for-the-badge&logo=godaddy&logoColor=black)
 
 **Tools**
 
@@ -66,6 +93,7 @@ I'm the developer behind a production jewellery e-commerce platform: an **Angula
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
 ![XAMPP](https://img.shields.io/badge/XAMPP-FB7A24?style=for-the-badge&logo=xampp&logoColor=white)
 ![npm](https://img.shields.io/badge/npm-CB3837?style=for-the-badge&logo=npm&logoColor=white)
+![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
 ![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
 
 ---
@@ -114,6 +142,6 @@ I'm the developer behind a production jewellery e-commerce platform: an **Angula
 - 📧 Email: [madhankumarjothi@gmail.com](mailto:madhankumarjothi@gmail.com)
 - 🌐 Website: [madhankumarj.com](https://madhankumarj.com/)
 
-I'm open to collaborating on Angular, WooCommerce and e-commerce integration work.
+I'm open to collaborating on Angular, MERN, WooCommerce and e-commerce integration work.
 
 <p align="center">Thanks for visiting! 😊</p>
