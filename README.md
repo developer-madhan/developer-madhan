@@ -94,16 +94,16 @@ I'm the developer behind a production jewellery e-commerce platform: an **Angula
 ## 📈 GitHub stats
 
 <p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=developer-madhan&show_icons=true&count_private=true&include_all_commits=true&theme=tokyonight&hide_border=true" alt="GitHub stats"/>
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=developer-madhan&layout=compact&langs_count=8&theme=tokyonight&hide_border=true" alt="Top languages"/>
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=developer-madhan&theme=tokyonight" alt="GitHub profile details" width="100%"/>
+</p>
+
+<p align="center">
+  <img height="180" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=developer-madhan&theme=tokyonight" alt="GitHub stats"/>
+  <img height="180" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=developer-madhan&theme=tokyonight" alt="Most-committed languages"/>
 </p>
 
 <p align="center">
   <img src="https://streak-stats.demolab.com?user=developer-madhan&theme=tokyonight&hide_border=true" alt="GitHub streak"/>
-</p>
-
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=developer-madhan&theme=tokyo-night&hide_border=true&area=true" alt="Contribution graph" width="100%"/>
 </p>
 
 ---
