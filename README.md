@@ -27,7 +27,7 @@ Welcome to my GitHub profile! I'm a passionate software developer exploring code
 Connect with me via:
 - 💼 GitHub: https://github.com/developer-madhan
 - 📧 Email: madhankumarjothi@gmail.com
-- 🌐 Website: madhankumarj.com
+- 🌐 Website: [madhankumarj](https://madhankumarj.com/)
 
 
 Thanks for visiting! 😊
